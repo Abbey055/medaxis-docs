@@ -8,7 +8,7 @@ Visit [MedAxis](https://medaxis-six.vercel.app/) and sign in with the account yo
 
 ## Install on Windows
 
-1. Open [Windows releases](https://github.com/Abbey055/MedAxis-Desktop/releases).
+1. Open [Windows releases](https://github.com/Abbey055/medaxis-releases/releases).
 2. Download the x64 EXE for a normal installation or ask your IT team to deploy the MSI.
 3. Compare the installer with SHA256SUMS.txt and follow your institution’s installation policy. Windows may warn about an unsigned installer.
 4. Open MedAxis from the Start Menu and connect your existing account. The current public desktop release needs an internet connection to open the institution’s workspace.
